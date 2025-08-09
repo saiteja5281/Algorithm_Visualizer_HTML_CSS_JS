@@ -1,0 +1,55 @@
+body {
+  background-color: rgb(220, 245, 255);
+  font-family: Verdana, sans-serif;
+}
+
+.head {
+  margin: 20px auto;
+  text-align: center;
+  font-size: 30px;
+  background-color: #0074D9;
+  color: white;
+  border-radius: 19px;
+  font-weight: bolder;
+  width: 60%;
+  padding: 10px;
+}
+
+.data-container {
+  width: 600px;
+  height: 364px;
+  position: relative;
+  margin: 0 auto;
+}
+
+.bar {
+  width: 28px;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  background-color: #17a2b8;
+  transition: 0.2s all ease;
+}
+
+.bar__id {
+  position: absolute;
+  top: -24px;
+  width: 100%;
+  text-align: center;
+}
+
+.btn1, .btn2 {
+  padding: 12px;
+  font-weight: bolder;
+  background-color: #0074D9;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  border: none;
+  margin: 10px;
+}
+
+#ele {
+  text-align: center;
+  height: 35px;
+}
